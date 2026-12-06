@@ -4,7 +4,7 @@
 [![CodeQL](https://github.com/AloneRider-pixel/event-driven-platform/actions/workflows/codeql.yml/badge.svg)](https://github.com/AloneRider-pixel/event-driven-platform/actions/workflows/codeql.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Distributed order-processing reference system demonstrating Kafka messaging, microservice boundaries, an outbox for order events, basic idempotency checks, dead-letter handling, inventory release on order cancellation, and operational visibility. Kafka publishing retries up to three times and the outbox republishes unpublished rows. Refunds, payment-failure compensation and payment or workflow retries are not implemented; payment outcomes are simulated. AI-assisted reference build for learning; not a production deployment or independent hands-on Kubernetes/Docker experience.
+Distributed order-processing reference system demonstrating Kafka messaging, microservice boundaries, an outbox for order events, basic idempotency checks, dead-letter handling, inventory release on order cancellation, and operational visibility. Kafka publishing retries up to three times and the outbox republishes unpublished rows. Refunds, payment-failure compensation and payment or workflow retries are not implemented; payment outcomes are simulated. AI-assisted reference build: Docker Compose and Kafka are used in this project (project-level use, not production or professional experience).
 
 ## Why it matters
 
