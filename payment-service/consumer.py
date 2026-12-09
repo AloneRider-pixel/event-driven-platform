@@ -1,12 +1,11 @@
 """Payment Service Kafka Consumer - Listens for order.created events."""
 import asyncio
 import logging
-import os
 import sys
 
 sys.path.insert(0, "/app/shared")
 from kafka_utils import KafkaEventConsumer, KafkaEventProducer
-from main import process_payment, kafka_producer, KAFKA_SERVERS
+from main import process_payment, KAFKA_SERVERS
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("payment-consumer")
