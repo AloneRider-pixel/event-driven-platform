@@ -2,7 +2,6 @@
 Event definitions for the event-driven platform.
 All events follow a standard envelope pattern for consistency.
 """
-import json
 import uuid
 from datetime import datetime, timezone
 from typing import Any, Dict, Optional

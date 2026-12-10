@@ -4,7 +4,6 @@ Handles authentication, rate limiting, routing, and API versioning.
 """
 import logging
 import os
-import time
 from contextlib import asynccontextmanager
 from datetime import datetime, timezone
 
